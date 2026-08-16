@@ -1,0 +1,4 @@
+name = "testsay-bin"
+version = "1.0.0"
+description = "Basic test repo for Jarona ( Pre-compiled binary )"
+source = "https://github.com/guvcc/testsay/jarona-bin/1.0.0/testsay"
